@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="student_attendance_and_grade_report">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/student_attendance_and_grade_report.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
